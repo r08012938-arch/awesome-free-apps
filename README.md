@@ -19,7 +19,7 @@ The goal is to help people discover genuinely useful apps that are free to use.
 
 📚 Education
 
-- Add useful free learning and education apps here.
+- "JLPT Read" (https://jlptread.com/app) — Free Japanese graded reading app (iOS & Android) for JLPT N5–N1 with toggleable furigana, audio, kanji stroke order, and 6-language translations.
 
 🔒 Privacy & Security
 
